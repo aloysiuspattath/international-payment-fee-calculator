@@ -1,11 +1,11 @@
 {
-  "lastUpdated": "November 30, 2026 at 6:39 AM UTC",
+  "lastUpdated": "December 1, 2026 at 2:43 PM UTC",
   "exchangeRates": {
     "USD": 1,
-    "GBP": "0.78",
+    "GBP": "0.76",
     "EUR": "0.93",
-    "CAD": "1.31",
-    "INR": "83.15"
+    "CAD": "1.32",
+    "INR": "84.86"
   },
   "stripe": {
     "US": {
