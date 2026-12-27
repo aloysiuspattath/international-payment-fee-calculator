@@ -3,20 +3,53 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Free Stripe & PayPal International Fee Calculator | B2B Costs</title>
-    <meta name="description" content="Calculate the exact net profit after Stripe and PayPal international payment fees for B2B and SaaS.">
-    <link rel="canonical" href="https://fees.techfliq.com/index.html">
+    <title>Stripe International Transaction Fee & Foreign Fee Calculator</title>
+    <meta name="description" content="Use our free credit card foreign transaction fee calculator to compare Stripe international transaction fees (up to 5.4% + $0.30) & PayPal when paying vendors.">
+    <link rel="canonical" href="https://fees.techfliq.com/">
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     
     <script type="application/ld+json">
     {
-      "@context": "https://schema.org",
-      "@type": "WebApplication",
-      "name": "Free Stripe & PayPal International Fee Calculator | B2B Costs",
-      "description": "Calculate the exact net profit after Stripe and PayPal international payment fees for B2B and SaaS.",
-      "applicationCategory": "BusinessApplication",
-      "operatingSystem": "All"
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Stripe International Transaction Fee & Foreign Fee Calculator",
+  "url": "https://fees.techfliq.com/",
+  "description": "Use our free credit card foreign transaction fee calculator to compare Stripe international transaction fees (up to 5.4% + $0.30) & PayPal when paying vendors.",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "All"
+}
+    </script>
+    <script type="application/ld+json">
+    {
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What are the fees for paying an international vendor by credit card through a payment platform?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Paying an international vendor by credit card through a payment platform typically combines a base processing fee (1.5%–3.99% on Stripe or 2.9%–4.99% on PayPal), an international card surcharge (0%–1.75%), a currency conversion fee (1%–2% on Stripe when currencies differ), and a small fixed fee per transaction. On a US Stripe account, a cross-border card payment with currency conversion totals 5.4% + $0.30 before any card-issuer foreign transaction fee."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What is the Stripe international transaction fee?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "For a standard US Stripe account, the international transaction fee stacks on top of the 2.9% + $0.30 domestic rate: +1.5% for international cards (4.4% + $0.30 total) and +1% if currency conversion is required (5.4% + $0.30 total). Rates differ by merchant country, such as 1.5% base + 1.5% international + 2% FX in the UK and EU."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How does a credit card foreign transaction fee calculator work?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Enter the transaction amount, select the merchant origin country, and choose the customer or vendor card country. The calculator adds the base processing rate, cross-border surcharge, currency conversion fee, and fixed fee for both Stripe and PayPal to display total fee percentages and exact net amount received."
+      }
     }
+  ]
+}
     </script>
     
     <link rel="stylesheet" href="styles.css">
@@ -56,7 +89,7 @@
     <main class="container">
         <header>
             <div class="badge" id="last-updated-badge">Rates updated: Loading...</div>
-            <h1>Global Payment Fee Matrix</h1>
+            <h1>International Transaction & Foreign Fee Calculator</h1>
             <p>Calculate exact net profit across international borders.</p>
         </header>
 
@@ -163,15 +196,120 @@
         </section>
 
         
-    <section class="seo-content" style="padding: 2rem; color: var(--text-secondary); max-width: 800px; margin: 0 auto; line-height: 1.6; background: rgba(0,0,0,0.2); border-radius: 16px; margin-top: 2rem; border: 1px solid rgba(255,255,255,0.05);">
-        <h2 style="color: var(--text-primary); margin-bottom: 1rem; font-size: 1.5rem;">Understanding Cross-Border Fees from United States to United Kingdom</h2>
-        <p style="margin-bottom: 1.5rem;">When processing international payments between United States and United Kingdom, businesses often overlook hidden costs. Both Stripe and PayPal charge a base domestic fee, but international transactions trigger additional surcharges.</p>
-        
-        <h3 style="color: var(--text-primary); margin-bottom: 0.5rem; font-size: 1.25rem;">The Hidden Cost of Cross-Border Payments</h3>
-        <p style="margin-bottom: 1.5rem;">If your business is located in United States and you charge a customer's card issued in United Kingdom, you typically face an <strong>International Card Surcharge</strong>. Furthermore, if the transaction requires currency conversion, a <strong>Currency Conversion Surcharge</strong> is applied. Our calculator breaks down these exact percentages so you know your true net profit.</p>
-        
-        <h3 style="color: var(--text-primary); margin-bottom: 0.5rem; font-size: 1.25rem;">Stripe vs. PayPal for Global B2B</h3>
-        <p>While Stripe often separates the international card fee and currency conversion fee, PayPal often bundles them into a higher flat percentage or applies differing fixed fees based on the specific corridor. Always compare the <strong>Net Received</strong> amount to determine the most cost-effective gateway for your United Kingdom customers.</p>
+    <section class="seo-content">
+        <h2>What Are the Fees for Paying an International Vendor by Credit Card Through a Payment Platform?</h2>
+        <p>When paying an international vendor by credit card through a payment platform like Stripe or PayPal, total costs usually range from <strong>3.5% to 5.4%+ per transaction</strong> plus a small fixed fee. Instead of one flat number, platforms stack up to four separate charges:</p>
+        <ul class="seo-list">
+            <li><strong>Base Processing Fee:</strong> The standard domestic card fee (for example, <strong>2.9% + $0.30</strong> on US Stripe or <strong>3.49% + $0.49</strong> on US PayPal).</li>
+            <li><strong>International Card Surcharge:</strong> Added when the card and merchant account are in different countries (typically <strong>0.6%–1.75%</strong> on Stripe and <strong>1.29%–1.5%</strong> on PayPal).</li>
+            <li><strong>Currency Conversion Fee (FX):</strong> Applied when converting between currencies (typically <strong>1%</strong> on US Stripe and <strong>2%</strong> on most non-US Stripe regions).</li>
+            <li><strong>Fixed Per-Transaction Fee:</strong> A small flat charge in the settlement currency (e.g., $0.30, £0.20, €0.25).</li>
+        </ul>
+        <p>Keep in mind that your credit card issuer may also charge a separate foreign transaction fee (commonly 0%–3%) if the vendor bills you in a foreign currency.</p>
+
+        <h2>Credit Card Foreign Transaction Fee Calculator: Stripe vs. PayPal</h2>
+        <p>Use the calculator above as a live <strong>credit card foreign transaction fee calculator</strong> for cross-border B2B and vendor payments. Enter the invoice amount, select the account origin country, and choose the card country to instantly compare total fees and net received between Stripe and PayPal.</p>
+        <p>On a US-to-international card payment, Stripe's itemized structure totals <strong>4.4% + $0.30</strong> without currency conversion and <strong>5.4% + $0.30</strong> with currency conversion. PayPal's US cross-border card pricing starts at <strong>4.99% + $0.49</strong> (3.49% base + 1.5% international surcharge) before any applicable exchange-rate spread. Always check both sides of the corridor before choosing a platform.</p>
+
+        <h2>Stripe International Transaction Fee Breakdown by Country</h2>
+        <p>The <strong>Stripe international transaction fee</strong> varies significantly by merchant country. Below are standard public rates pulled from our live rate config:</p>
+        <div class="table-wrapper">
+            <table class="seo-table">
+                <thead>
+                    <tr>
+                        <th>Merchant Country</th>
+                        <th>Base Fee</th>
+                        <th>Intl Card</th>
+                        <th>FX Conv.</th>
+                        <th>Fixed Fee</th>
+                        <th>Total w/ FX</th>
+                    </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>United States (US)</td>
+                    <td>2.9%</td>
+                    <td>1.5%</td>
+                    <td>1%</td>
+                    <td>$0.30</td>
+                    <td><strong>5.4% + $0.30</strong></td>
+                </tr>
+                <tr>
+                    <td>United Kingdom (UK)</td>
+                    <td>1.5%</td>
+                    <td>1.5%</td>
+                    <td>2%</td>
+                    <td>£0.20</td>
+                    <td><strong>5% + £0.20</strong></td>
+                </tr>
+                <tr>
+                    <td>European Union (EU)</td>
+                    <td>1.5%</td>
+                    <td>1.5%</td>
+                    <td>2%</td>
+                    <td>€0.25</td>
+                    <td><strong>5% + €0.25</strong></td>
+                </tr>
+                <tr>
+                    <td>Canada (CA)</td>
+                    <td>2.9%</td>
+                    <td>0.6%</td>
+                    <td>2%</td>
+                    <td>C$0.30</td>
+                    <td><strong>5.5% + C$0.30</strong></td>
+                </tr>
+                <tr>
+                    <td>India (IN)</td>
+                    <td>2%</td>
+                    <td>1%</td>
+                    <td>2%</td>
+                    <td>None</td>
+                    <td><strong>5%</strong></td>
+                </tr>
+                <tr>
+                    <td>Australia (AU)</td>
+                    <td>1.75%</td>
+                    <td>1.75%</td>
+                    <td>2%</td>
+                    <td>A$0.30</td>
+                    <td><strong>5.5% + A$0.30</strong></td>
+                </tr>
+                <tr>
+                    <td>Japan (JP)</td>
+                    <td>3.6%</td>
+                    <td>0%</td>
+                    <td>2%</td>
+                    <td>None</td>
+                    <td><strong>5.6%</strong></td>
+                </tr>
+                <tr>
+                    <td>Singapore (SG)</td>
+                    <td>3.4%</td>
+                    <td>0%</td>
+                    <td>2%</td>
+                    <td>S$0.50</td>
+                    <td><strong>5.4% + S$0.50</strong></td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <h2>Popular International Payment Fee Corridors</h2>
+        <p>Jump directly to a pre-configured corridor calculator to inspect exact Stripe and PayPal cross-border fees:</p>
+        <div class="corridor-links">
+            <a href="us-to-uk.html" class="corridor-link">United States to United Kingdom Fees</a>
+            <a href="us-to-eu.html" class="corridor-link">United States to European Union Fees</a>
+            <a href="us-to-ca.html" class="corridor-link">United States to Canada Fees</a>
+            <a href="us-to-in.html" class="corridor-link">United States to India Fees</a>
+            <a href="us-to-au.html" class="corridor-link">United States to Australia Fees</a>
+            <a href="us-to-jp.html" class="corridor-link">United States to Japan Fees</a>
+            <a href="us-to-sg.html" class="corridor-link">United States to Singapore Fees</a>
+            <a href="uk-to-us.html" class="corridor-link">United Kingdom to United States Fees</a>
+            <a href="eu-to-us.html" class="corridor-link">European Union to United States Fees</a>
+            <a href="ca-to-us.html" class="corridor-link">Canada to United States Fees</a>
+            <a href="in-to-us.html" class="corridor-link">India to United States Fees</a>
+            <a href="au-to-us.html" class="corridor-link">Australia to United States Fees</a>
+        </div>
     </section>
     
 
